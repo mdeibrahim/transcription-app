@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --text: #0f172a;
+  --muted: #475569;
+  --surface: #ffffff;
+  --surface-soft: #f8fafc;
+  --border: #dbe3ee;
+  --ring: #22c55e;
+}
+
+body {
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, #dbeafe 0%, transparent 30%),
+    radial-gradient(circle at 85% 20%, #e2e8f0 0%, transparent 35%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+  min-height: 100vh;
+}
+
+* {
+  border-color: var(--border);
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #0f172a;
+}

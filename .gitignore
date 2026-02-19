@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+*.db
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# General
+.DS_Store
+*.log
+.idea/
+.vscode/
+dist/
+build/
+
+# Model cache (large files)
+backend/.cache/
